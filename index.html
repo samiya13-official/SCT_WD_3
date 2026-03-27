@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Dev Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-container">
+  <h1>Web Development Quiz</h1>
+  <div id="progress">Question 1 of 5</div>
+
+  <div id="quiz">
+    <h2 id="question">Question text</h2>
+    <div id="options"></div>
+  </div>
+
+  <button id="nextBtn">Next</button>
+</div>
+
+<div id="result" class="hidden">
+  <div class="result-container">
+
+    <h1>🎯 Your Result</h1>
+
+    <div class="score-card">
+      <div class="circle">
+        <h2 id="finalScore">0/5</h2>
+      </div>
+
+      <p id="percentage"></p>
+      <p id="message"></p>
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+    <button class="restart-btn" onclick="restartQuiz()">Restart Quiz</button>
+
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
